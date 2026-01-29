@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <p class="logo"><a href="">logo</a></p>
+      <nav>
+        <ul>
+          <li><a href="/">About</a></li>
+          <li><a href="/">Portfolio</a></li>
+          <li><a href="/">Skills</a></li>
+          <li><a href="/">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button">Download CV</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 배너 부분 -->
+    <section class="banner">
+      <h1>Hi, I'm John Smith Frontend Developer & Designer</h1>
+      <p>Crafting beautiful and functional web experiences with a passion for clean code and pixel-perfect design.
+      </p>
+    </section>
+    <nav>
+      <a href="/">View My Work</a>
+      <a href="/">Contact Me</a>
+    </nav>
+    <!-- 프로필 부분 -->
+    <section class="profileWrapper">
+      <div class="container">
+        <img src="./images/profile_img.jpg" alt="profile">
+        <h2>About Me </h2>
+        <p>With over 5 years of experience in frontend development, I specialize in creating responsive, user-friendly
+          websites and applications. My approach combines clean code practices with innovative design solutions. </p>
+        <div class="skill">
+          <img src="./images/icon.png" alt="tag_icon">
+          <h4>Clean Code</h4>
+          <p>Writing maintainable, scalable, and efficient code is my priority. </p>
+        </div>
+        <div class="skill">
+          <img src="./images/pen_icon.png" alt="pen_icon">
+          <h4>Creative Design</h4>
+          <p>Combining aesthetics with functionality to create engaging user experiences. </p>
+        </div>
+      </div>
+    </section>
+      <!-- 피쳐 부분 -->
+    <section class="featureWrapper">
+      <div class="container">
+        <h2>Featured Projects </h2>
+        <p>A selection of my recent work</p>
+        <ul class="features">
+          <li class="feature">
+            <figure>
+              <a href="/"><img src="./images/feature_01 1.png" alt="platform_image"></a>
+              <h4>E-commerce Platform</h4>
+              <p>A full-featured online shopping platform with modern UI/UX design. </p>
+              <p class="ribbon"><span>React</span><span>Node.js</span></p>
+            </figure>
+          </li>
+          <li class="feature">
+            <figure>
+              <a href="/"><img src="./images/feature_02.png" alt="dashboard_image"></a>
+              <h4>Analytics Dashboard</h4>
+              <p>Real-time data visualization dashboard for business analytics.</p>
+              <p class="ribbon"><span>Vue.js</span><span>D3.js</span></p>
+            </figure>
+          </li>
+          <li class="feature">
+            <figure>
+              <a href="/"><img src="./images/feature_03.png" alt="app_image"></a>
+              <h4>Fitness App</h4>
+              <p>Mobile fitness tracking application with workout plans.</p>
+              <p class="ribbon"><span>React Native</span><span>Firebase</span></p>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- 폼 부분 -->
+    <section class="formWrapper">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <p>Let's discuss your next project</p>
+        <form action="">
+          <dl>
+            <dt>
+              <label for="username">Name</label>
+            </dt>
+            <dd>
+              <input type="text" id="username" name="username">
+            </dd>
+            <dt>
+              <label for="useremail">Email</label>
+            </dt>
+            <dd>
+              <input type="email" id="useremail" name="useremail">
+            </dd>
+            <dt>
+              <label for="review">Message</label>
+            </dt>
+            <dd>
+              <input type="text" id="review" name="review">
+            </dd>
+          </dl>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <a href="/"><img src="./images/footer icon - Git.svg" alt="git_image"></a>
+      <a href="/"><img src="./images/footer icon - Dribble.svg" alt="dribble_img"></a>
+      <a href="/"><img src="./images/footer icon - x.svg" alt="x_img"></a>
+      <a href="/"><img src="./images/footer icon - linked in.svg" alt="in_image"></a>
+    </nav>
+  </footer>
+</body>
+
+</html>
